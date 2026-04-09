@@ -285,6 +285,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.make.com/favicon.ico" height="14"/> [Make](https://github.com/integromat/make-mcp-server)<sup><sup>⭐</sup></sup> - Turn Make scenarios into callable tools for AI assistants.
 - <img src="https://www.taskade.com/favicon.ico" height="14"/> [Taskade MCP](https://github.com/taskade/mcp)<sup><sup>⭐</sup></sup> - Official Taskade MCP server + OpenAPI → MCP codegen to build AI agent tools from any API and connect Taskade to Claude, Cursor, and more.
+- <img src="https://cdn.simpleicons.org/github/8A8A8A" height="14"/> [nexus-agents](https://github.com/williamzujkowski/nexus-agents) - Intelligent orchestration platform that routes tasks to the best AI model (Claude, Codex, Gemini, OpenCode) using data-driven algorithms. 29 MCP tools, multi-model consensus voting, dev pipeline, and 8 memory backends.
 
 <br />
 
